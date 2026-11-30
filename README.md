@@ -22,3 +22,7 @@ Game chiến thuật dàn trận phong cách **Ogre Battle: The March of the Bla
 
 - Single-file HTML/CSS/JS (~10 MB, toàn bộ hình ảnh nhúng base64).
 - Không phụ thuộc server, không thư viện ngoài.
+
+## Tín dụng
+
+- Âm thanh va chạm trong trận: bộ "Impact Sounds" của Kenney (CC0) — xem `audio-license-kenney.txt`.
