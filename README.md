@@ -25,4 +25,4 @@ Game chiến thuật dàn trận phong cách **Ogre Battle: The March of the Bla
 
 ## Tín dụng
 
-- Âm thanh va chạm trong trận: bộ "Impact Sounds" và "RPG Audio" của Kenney (CC0) — xem `audio-license-kenney.txt`.
+- Âm thanh va chạm trong trận: bộ "Impact Sounds" và "RPG Audio" của Kenney (CC0) — xem `audio-license-kenney.txt`. Tiếng kiếm chém: bộ "20 Sword Sound Effects" của StarNinjas trên OpenGameArt (CC0) — xem `audio-credits-starninjas.txt`.
